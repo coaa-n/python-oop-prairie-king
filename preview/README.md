@@ -1,6 +1,6 @@
 # Application screenshots
 
-Original application screenshots from the academic project.
+English-localized interface illustrations and unchanged gameplay screenshots from the academic project. The application itself retains its original Serbian-language interface.
 
 ## Boss Stage
 

@@ -161,11 +161,11 @@ The `load_all_scores()` and `save_score()` functions read, update and sort resul
 
 The interface uses Qt widgets, layouts, keyboard events and custom painting. `QPainter` renders entity sprites, health indicators, score indicators and the background. The application also supports fullscreen switching, music and sound-effect volume control, and video transitions between story levels.
 
-The original interface is in Serbian. The source code is preserved in its original academic form.
+The application retains its original Serbian-language interface and academic source code. English-localized interface illustrations are provided for documentation.
 
 ## Application screenshots
 
-The screenshots show the original Serbian-language interface and the software features described above.
+The menu, settings, highscore and loading images are edited English-language illustrations of the original interface. Gameplay and boss-stage screenshots are unchanged. The illustrations do not represent a separate English-language application build.
 
 | Mode selection | Difficulty configuration |
 |---|---|
